@@ -34,3 +34,6 @@ Due to GitHub file size limitations, the Excel dashboard file is hosted external
 
 ## 🎯 Outcome
 This project demonstrates strong Excel data analysis, visualization, and storytelling skills.
+
+## 👤 Author
+Anand Rajput Aspiring Data Analyst / MIS Executive
